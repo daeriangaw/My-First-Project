@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="music/v09044g40000cjsvdpbc77ubnsbpcir0.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="music-button">♫</button>
+
+    <!-- FLOATING HEARTS -->
+    <div id="heartContainer"></div>
+
+    <!-- WELCOME PAGE -->
+    <section id="welcome" class="page active">
+        <div class="content-card welcome-card">
+                <div class="welcome-decoration">💗🎂✧･ﾟ: *✧･ﾟ:*🎂💗</div>
+                <p class="small-heading">"A SPECIAL DAY FOR SOMEONE SPECIAL"</p>
+                <h1 class="welcome-title">Happy Birthday!</h1>
+                <h2 class="nickname">🌻 Say Lwel Wah 🌻</h2>
+                <p class="welcome-text">
+                    It may not be worth much in material value, but I hope it will be worth a lot in momeries.
+                </p>
+            <button data-page="menu" class="main-button">
+                Click with LOVE ✨
+            </button>
+        </div>
+    </section>
+
+    <!-- MENU PAGE -->
+    <section id="menu" class="page">
+        <div class="page-card">
+            <h1>Something Special For You 💕</h1>
+            <p>Choose and enjoy your little surprises.</p>
+
+            <div class="menu-grid">
+                <button data-page="message" class="menu-button">
+                    💌 Birthday Message
+                </button>
+
+                <button data-page="gallery" class="menu-button">
+                    📸 Memories
+                </button>
+
+                <button data-page="letter" class="menu-button">
+                    ✉️ Special Letters
+                </button>
+
+                <button data-page="cake" class="menu-button">
+                    🎂 Birthday Cake
+                </button>
+
+                <button data-page="final" class="menu-button">
+                    💖 Things I Admire About You 💖
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE PAGE -->
+    <section id="message" class="page">
+        <div class="page-card">
+            <h1>🎂 Happy Birthday, My Dearest! 🎂</h1>
+
+<p>
+        <strong>By the Grace of GOD</strong>, may you be blessed with another beautiful year filled with love, happiness, good health, wisdom, and countless blessings.
+        On your special day, I pray that God continues to guide your steps, protect you from every harm, strengthen you through difficult times, and lead you towards the beautiful future He has planned for you.
+    <p> May every new chapter bring you closer to your dreams. May you never lose your strength, faith, kindness, and beautiful smile. Whenever life becomes difficult, I hope you always remember that God’s plans are greater than our worries, and His timing is always perfect.  I pray that your heart will always find peace in His presence and that His unconditional love will surround you wherever you go.</p>
+
+</p>
+    <p>
+       
+        <p> <strong>“The Lord bless you and keep you; the Lord make His face shine on you and be gracious to you.” Numbers 6:24–25
+        </strong></p>
+        <p>I’m truly grateful to God for your existence. You are someone I deeply respect, appreciate, and cherish.</p>
+    </p>
+
+            <p>
+                <p><strong>🎂Happy Birthday once again, my Special Girl.🎂</strong></p>
+                May all your dreams come true.
+                You deserve all the happiness in the world. I love you so much. 💗
+            </p>
+
+            <button data-page="menu" class="main-button">
+                Back to Menu
+            </button>
+        </div>
+    </section>
+
+    <!-- GALLERY PAGE -->
+    <section id="gallery" class="page">
+        <div class="page-card gallery-card">
+            <h1>Memories 📸</h1>
+            <p>You are more beautiful than you think!</p>
+
+            <div class="gallery-grid">
+                <img src="Photos/6150154784762173183_120.jpg" alt="Memory 1">
+                <img src="Photos/6150154784762173184_120.jpg" alt="Memory 2">
+                <img src="Photos/6150154784762173221_121.jpg" alt="Memory 3">
+                <img src="Photos/6150154784762173188_121.jpg" alt="Memory 4">
+                <img src="Photos/6150154784762173222_121.jpg" alt="Memory 5">
+                <img src="Photos/6150154784762173206_121.jpg" alt="Memory 6">
+                <img src="Photos/6150154784762173192_121.jpg" alt="Memory 7">
+                <img src="Photos/6150154784762173193_119.jpg" alt="Memory 8">
+                <img src="Photos/6150154784762173200_119.jpg" alt="Memory 9">
+                <img src="Photos/6150154784762173203_119.jpg" alt="Memory 10">
+                <img src="Photos/6150154784762173204_119.jpg" alt="Memory 11">
+                <img src="Photos/6150154784762173223_121.jpg" alt="Memory 12">
+            </div>
+
+            <button data-page="menu" class="main-button">
+                Back to Menu
+            </button>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+        <button id="closeLightbox" class="close-button">×</button>
+        <img id="lightboxImage" src="" alt="Selected memory">
+    </div>
+
+    <!-- SPECIAL LETTER PAGE -->
+    <section id="letter" class="page">
+        <div class="page-card letter-card">
+
+            <div id="closedLetter">
+                <h1>Open When... 💌</h1>
+                <p class="letter-intro">
+                    I wrote these little letters for you.
+                    Open one whenever you need it.
+                </p>
+
+                <div class="envelope-grid">
+
+                    <button class="envelope-card" data-letter-index="0">
+                        <span class="envelope-icon">💌</span>
+                        <span>Open When You Miss Me</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="1">
+                        <span class="envelope-icon">💗</span>
+                        <span>Open When You're Sad</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="2">
+                        <span class="envelope-icon">🌙</span>
+                        <span>Open When You Can't Sleep</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="3">
+                        <span class="envelope-icon">⭐</span>
+                        <span>Open When You Need Motivation</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="4">
+                        <span class="envelope-icon">😊</span>
+                        <span>Open When Things Aren’t Going Well with Family
+</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="5">
+                        <span class="envelope-icon">💗</span>
+                        <span>Open When You Overthinking</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="6">
+                        <span class="envelope-icon">🕊️</span>
+                        <span>Open When You're Angry</span>
+                    </button>
+
+                    <button class="envelope-card" data-letter-index="7">
+                        <span class="envelope-icon">🧸</span>
+                        <span>Open When You Feel Lonely</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div id="openLetter" class="hidden">
+                <div class="letter-paper">
+                    <div class="letter-to">A little letter for you 💗</div>
+                    <h2 id="letterTitle"></h2>
+                    <div id="letterContent" class="letter-content"></div>
+                    <p class="letter-signature">With love, Always 💕</p>
+                </div>
+
+                <button id="backToEnvelopes" class="main-button">
+                    ← Back to Letters
+                </button>
+            </div>
+
+            <button data-page="menu" class="main-button letter-menu-btn">
+                Back to Menu
+            </button>
+
+        </div>
+    </section>
+
+    <!-- CAKE PAGE -->
+    <section id="cake" class="page">
+        <div class="page-card cake-card">
+            <h1>Make a Wish! 🎂</h1>
+            <p>Click the candle.</p>
+
+            <div id="birthdayCake" class="birthday-cake">
+                <div class="candle" id="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+            <p id="cakeInstruction">Tap the candle! ✨</p>
+
+            <div id="birthdayWish" class="hidden">
+                <h2>Happy Birthday To You! 🎉</h2>
+                <h2>May God Bless You More and More! 💗</h2>
+            
+            </div>
+
+            <button data-page="menu" class="main-button">
+                Back to Menu
+            </button>
+        </div>
+    </section>
+
+    <!-- FINAL PAGE -->
+    <section id="final" class="page">
+        <div class="page-card final-card">
+            <div class="final-heart">💗</div>
+
+            <h1>Your relationship with GOD!</h1>
+
+            <ul> 
+                <li>The way you see things from different perspectives.</li>
+                <li>Your thoughtful opinions.</li><li>Your kindness.
+</li><li> The way you keep going even when life gets difficult.
+</li><li>Your ability to face challenges.
+</li><li>The way you work towards your dreams.
+</li><li>Your resilience.
+</li><li>Your desire to build a good future.
+</li><li>Your hardworking.</li><li> Your efforts, even when nobody notices.
+.</li><li>Your empathy.
+</li><li>Your appreciation for little things.
+</li><li>Your smile.
+</li><li>I appreciate the little things you share with me.
+
+</ul>
+
+            <h2>May God Bless You Always. 💕</h2>
+        
+
+            <button data-page="welcome" class="main-button">
+                Start Again
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
